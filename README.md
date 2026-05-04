@@ -1,5 +1,3 @@
-readme_content = """# Libft - Personal C Library
-
 ## 📝 Description
 Libft is a foundational project at 42 School. The goal is to recreate various standard C library functions, as well as additional utility functions that will be used in future projects. This library serves as a robust toolbox for C programming, emphasizing memory management and low-level logic.
 
